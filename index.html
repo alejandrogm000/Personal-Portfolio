@@ -349,6 +349,7 @@
     background:rgba(200,215,235,0.03);margin-bottom:8px;
     animation:fieldSweep 6.4s ease-in-out infinite;
   }
+  .fm-input.fm-result{height:28px;border-color:var(--blue-line-strong)}
   @keyframes fieldSweep{
     0%, 8%, 100%{border-color:var(--blue-line);box-shadow:none;background:rgba(200,215,235,0.03)}
     3%{border-color:var(--blue-400);box-shadow:0 0 0 2px var(--blue-glow);background:rgba(77,132,207,0.1)}
@@ -786,6 +787,45 @@
             <div class="fm-field"><div class="fm-field-col"><label>End Time</label><div class="fm-input" style="animation-delay:5.6s"></div></div><div class="fm-setbtn">Set</div></div>
           </div>
           <div class="fm-submit">Submit <span class="fm-check">✓</span></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="project" style="margin-top:28px">
+      <div class="project-info">
+        <div class="project-labels">
+          <div><div class="k">Project</div><div class="v">04</div></div>
+          <div class="right"><div class="k">Domain</div><div class="v">Workforce Planning</div></div>
+        </div>
+        <h3>Peak-Season Labor Forecasting Tool</h3>
+        <p>
+          A second VBA form I built for Designers Choice to answer one question: how many extra workers
+          do we need? Most of the year's volume lands in four short peak windows, like Valentine's Day,
+          Mother's Day and Thanksgiving, and the company had to staff for them in advance. In the form you
+          enter the volume in boxes, the box size, the product and the product type, plus the efficiency
+          you expect from the crew. Seasonal hires usually have no experience, so that percentage is
+          set below what a trained team would reach. The form then returns the number of extra employees
+          the line needs.
+        </p>
+        <div class="tag-row">
+          <span>VBA</span>
+          <span>UserForm Design</span>
+          <span>Forecasting</span>
+          <span>Workforce Planning</span>
+        </div>
+      </div>
+      <div class="project-visual project-visual-blue project-visual-tall">
+        <div class="form-mock" aria-hidden="true">
+          <div class="form-mock-head" style="margin-top:4px"><span class="fm-dot"></span>Peak-Season Labor Forecast</div>
+          <div class="form-mock-grid">
+            <div class="fm-field"><div class="fm-field-col"><label>Product</label><div class="fm-input fm-select" style="animation-delay:0s">▾</div></div></div>
+            <div class="fm-field"><div class="fm-field-col"><label>Product Type</label><div class="fm-input fm-select" style="animation-delay:.6s">▾</div></div></div>
+            <div class="fm-field"><div class="fm-field-col"><label>Box Size</label><div class="fm-input fm-select" style="animation-delay:1.2s">▾</div></div></div>
+            <div class="fm-field"><div class="fm-field-col"><label>Volume (boxes)</label><div class="fm-input" style="animation-delay:1.8s"></div></div></div>
+          </div>
+          <div class="fm-field" style="margin-bottom:12px"><div class="fm-field-col"><label>Expected Efficiency (%)</label><div class="fm-input" style="animation-delay:2.4s"></div></div></div>
+          <div class="fm-submit" style="margin-bottom:12px">Calculate</div>
+          <div class="fm-field"><div class="fm-field-col"><label>Extra Workers Needed</label><div class="fm-input fm-result" style="animation-delay:3.4s"></div></div></div>
         </div>
       </div>
     </article>
